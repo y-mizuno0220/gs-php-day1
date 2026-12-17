@@ -1,0 +1,121 @@
+/* ===== ページ全体 ===== */
+body {
+    margin: 0;
+    background-color: #ffffff;
+    color: #333333;
+    font-family: 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Noto Sans JP', sans-serif;
+    line-height: 1.7;
+}
+
+/* 中身を中央に寄せる箱（3ページ共通） */
+.container {
+    max-width: 560px;
+    margin: 48px auto;
+    padding: 0 20px;
+}
+
+/* 一覧ページは表が横に長いので、広めにする */
+.container.wide {
+    max-width: 960px;
+}
+
+h1 {
+    margin: 0 0 32px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid #e5e5e5;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+/* ===== 入力フォーム（input.php） ===== */
+
+/* 1つの質問のまとまり */
+.field {
+    margin-bottom: 24px;
+}
+
+/* 質問の文字 */
+.field-title {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+input[type='text'],
+input[type='email'] {
+    box-sizing: border-box;
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #d0d0d0;
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+input[type='text']:focus,
+input[type='email']:focus {
+    border-color: #333333;
+    outline: none;
+}
+
+/* ラジオボタンの選択肢を縦に並べる */
+.choices label {
+    display: block;
+    padding: 6px 0;
+    cursor: pointer;
+}
+
+.choices input[type='radio'] {
+    margin-right: 8px;
+}
+
+/* 送信ボタン */
+input[type='submit'] {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 6px;
+    background-color: #333333;
+    color: #ffffff;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+input[type='submit']:hover {
+    background-color: #555555;
+}
+
+/* ===== 送信完了（write.php） ===== */
+.message {
+    margin-bottom: 32px;
+    font-size: 18px;
+}
+
+/* ===== 一覧（read.php） ===== */
+table {
+    width: 100%;
+    margin-bottom: 32px;
+    border-collapse: collapse;
+    font-size: 14px;
+}
+
+th,
+td {
+    padding: 12px 8px;
+    border-bottom: 1px solid #e5e5e5;
+    text-align: left;
+}
+
+th {
+    border-bottom: 2px solid #333333;
+    white-space: nowrap;
+}
+
+/* ===== リンク（3ページ共通） ===== */
+a {
+    color: #333333;
+}
+
+a:hover {
+    color: #888888;
+}
